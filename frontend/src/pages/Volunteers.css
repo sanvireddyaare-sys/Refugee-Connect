@@ -1,0 +1,89 @@
+.volunteer-container{
+    display: flex;             
+    flex-direction: column;    
+    align-items: center;       
+    justify-content: center;   
+    width: 100vw;
+    text-align: center;            
+    padding: 20px;
+    overflow-x: hidden;   
+    overflow-y: auto;
+     margin-top: 140px;
+}
+.volunteer-container input{
+    padding: 10px;
+    width: 400px;
+    display: block;
+    margin: 15px;
+}
+.volunteerbtn{
+    background-color: teal;
+    color: white;
+}
+.status{
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    color: teal;
+    border: 1px solid teal;
+}
+.gender{
+    padding: 10px;
+    border-radius: 10px;
+    color: teal;
+    border: 1px solid teal;
+    display: block;
+}
+
+
+/* Skills row: keep skill, category, + button in one line */
+.volunteer-container .skills-row {
+    display: flex;
+    flex-wrap: nowrap;      /* no wrapping */
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+
+.volunteer-container .skills-row input,
+.volunteer-container .skills-row select {
+    flex: 1 1 auto;         /* let them grow equally */
+    min-width: 120px;       /* minimum width */
+}
+
+.volunteer-container .skills-row button {
+    flex: 0 0 auto;         /* keep + button fixed */
+}
+.cat{
+    padding: 10px;
+}
+.plus{
+    color: teal;
+    border: 1px solid teal;
+    padding: 10px;
+}
+.plus:hover {
+  color: white;
+  background-color: teal;
+  
+}
+.skills-row{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.skills-row input{
+    flex: 1;
+    min-width: 150px;
+}
+
+.skills-row select{
+    width: 180px;
+    padding: 10px;
+}

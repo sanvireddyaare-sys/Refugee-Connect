@@ -1,0 +1,21 @@
+.services {
+    display: flex;                
+    justify-content: center;      
+    align-items: center;          
+    text-align: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+table {
+    border-collapse: collapse;   
+    border: 2px solid teal;
+    width: 400px;
+    color: teal;
+}
+
+table, th, td {
+    border: 2px solid teal;
+    padding: 10px;
+    text-align: center;
+}

@@ -1,0 +1,21 @@
+.ngo-container {
+     display: flex;             
+    flex-direction: column;    
+    align-items: center;       
+    justify-content: center;   
+    width: 100vw;
+    text-align: center;            
+    padding: 20px;
+    overflow-x: hidden;   
+    overflow-y: auto;
+}
+.ngo-container input {
+    padding: 10px;
+    width: 400px;
+    display: block;
+    margin: 15px;
+}
+.ngobtn{
+    background-color: teal;
+    color: white;
+}
